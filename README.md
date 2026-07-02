@@ -31,7 +31,7 @@
 - Flutter SDK installed
 - A physical device or emulator for testing
 
-### 2. Download the Model (Jika belum ada)
+### 2. Download the Model
 This app uses a pre-trained food classification model. 
 
 1. Download the model from Kaggle: [Vision Classifier Food V1](https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-food-v1)
@@ -62,13 +62,11 @@ flutter run
 ```
 
 ## Screenshots
-> **Note to developer**: You can place screenshots of your app inside a `docs` or `assets` folder and link them here later.
-<br>
 
 <div align="center">
-  <img src="https://via.placeholder.com/250x500.png?text=Home+Screen" width="200" hspace="10"/>
-  <img src="https://via.placeholder.com/250x500.png?text=Scanning" width="200" hspace="10"/>
-  <img src="https://via.placeholder.com/250x500.png?text=Prediction+Result" width="200" hspace="10"/>
+  <img src="docs/1.jpeg" width="200" hspace="10"/>
+  <img src="docs/2.jpeg" width="200" hspace="10"/>
+  <img src="docs/3.jpeg" width="200" hspace="10"/>
 </div>
 
 ## License
